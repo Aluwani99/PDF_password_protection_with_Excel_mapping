@@ -1,0 +1,15 @@
+{
+  "name": "irp5-pdf-protector",
+  "version": "1.0.0",
+  "description": "Bulk password-protect IRP5 PDFs using employee ID numbers",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && node index.js\" \"cd client && react-scripts start\"",
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && react-scripts start",
+    "build:client": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
